@@ -1,0 +1,72 @@
+# 📱 SEN4302 - Lab Activity 01: Hello Android UI
+
+## 👨‍💻 Student Information
+| Detail | Value |
+| :--- | :--- |
+| **Project Name** | HelloAndroidUI-14621 |
+| **Student Name** | [Your Name] |
+| **Student ID** | [Your Student ID] |
+
+## ✨ Project Summary
+
+This project implements the requirements for Lab Activity 01 of Mobile Application Development (SEN4302), demonstrating basic UI creation, event handling, user input validation, and multi-activity navigation using two distinct Git branches.
+
+---
+
+## 🌳 Branch 1: `main` (Basic UI Implementation)
+
+The `main` branch contains the initial core requirements: a basic TextView and a Button that displays a Toast message upon interaction.
+
+### UI State: Basic Elements
+The initial screen contains the main title and the action button.
+
+!(assets/main_screen_1.png)
+
+### Interaction: Button Click
+When the button is clicked, a simple Toast notification is triggered.
+
+!(assets/main_screen_2.png)
+
+---
+
+## 🚀 Branch 2: `improved-ui` (Enhanced Features)
+
+The `improved-ui` branch contains all required enhancements, including an ImageView, an EditText field for user input, input validation, and navigation to a second activity.
+
+### UI State: Input and Enhanced Layout
+The main screen is updated to include an ImageView (Android logo) and an EditText field for user input.
+
+!(assets/improved_screen_3.png)
+
+### Interaction: Input Validation (Improvement 1)
+If the user attempts to click the navigation button without entering a value, input validation is triggered, and a Toast error message is displayed.
+
+* **No Input Entered:**
+    ![Image showing the validation Toast message when the input field is empty](assets/improved_screen_4.png)
+
+* **Validation Message:**
+    ![Image showing the validation Toast message when the input field is empty (close-up)](assets/improved_screen_5.png)
+
+### Interaction: Personalized Greeting and Navigation (Improvement 2 & 3)
+If input is successfully entered, a personalized greeting is shown via Toast, and the app navigates to the `ImprovedActivity` using an Intent. The input value is passed to the new screen.
+
+![Image showing the personalized greeting on the second activity after successful navigation](assets/improved_screen_6.png)
+
+---
+
+## 🛠️ Build and Run Instructions
+
+1.  **Clone the Repository:**
+    ```bash
+    git clone [https://github.com/YOUR_GITHUB_USERNAME/HelloAndroidUI-14621.git](https://github.com/YOUR_GITHUB_USERNAME/HelloAndroidUI-14621.git)
+    ```
+2.  **Open in Android Studio** and allow Gradle to sync.
+3.  **To view Phase 2:** Switch to the improved-ui branch:
+    ```bash
+    git checkout improved-ui
+    ```
+4.  Run the project on an emulator or physical device.
+
+---
+
+*Remember to replace `YOUR_GITHUB_USERNAME` and the filenames/paths if they differ.*
