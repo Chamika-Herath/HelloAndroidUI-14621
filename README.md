@@ -4,8 +4,8 @@
 | Detail | Value |
 | :--- | :--- |
 | **Project Name** | HelloAndroidUI-14621 |
-| **Student Name** | [Your Name] |
-| **Student ID** | [Your Student ID] |
+| **Student Name** | H.M.C.D.HERATH |
+| **Student ID** | 14621 |
 
 ## ✨ Project Summary
 
@@ -20,12 +20,12 @@ The `main` branch contains the initial core requirement: a basic TextView and a 
 ### UI State: Basic Elements
 The initial screen contains the main title and the action button.
 
-!(assets/main_screen_1.png.PNG)
+!(assets/main_screen_1.PNG)
 
 ### Interaction: Button Click
 When the button is clicked, a simple Toast notification is triggered.
 
-!(assets/main_screen_2.png)
+!(assets/main_screen_2.PNG)
 
 ---
 
@@ -36,21 +36,21 @@ The `improved-ui` branch contains all three required enhancements: ImageView, us
 ### UI State: Input and Enhanced Layout
 The main screen is updated to include an ImageView (Android logo) and an EditText field for user input.
 
-!(assets/improved_screen_3.png)
+!(assets/improved_screen_3.PNG)
 
 ### Interaction: Input Validation (Improvement 1)
 If the user attempts to click the navigation button without entering a value, input validation prevents navigation and displays a Toast error message.
 
 * **No Input Entered:**
-    ![Image showing the validation Toast message when the input field is empty](assets/improved_screen_4.png)
+    ![Image showing the validation Toast message when the input field is empty](assets/improved_screen_4.PNG)
 
 * **Validation Message:**
-    ![Image showing the validation Toast message when the input field is empty (close-up)](assets/improved_screen_5.png)
+    ![Image showing the validation Toast message when the input field is empty (close-up)](assets/improved_screen_5.PNG)
 
 ### Interaction: Personalized Greeting and Navigation (Improvement 2 & 3)
 If input is entered, a personalized Toast message is shown, and the app navigates to the `ImprovedActivity` using an Intent, passing the user's name to the new screen.
 
-![Image showing the personalized greeting on the second activity after successful navigation](assets/improved_screen_6.png)
+![Image showing the personalized greeting on the second activity after successful navigation](assets/improved_screen_6.PNG)
 
 ---
 
