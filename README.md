@@ -20,12 +20,12 @@ The `main` branch contains the initial core requirement: a basic TextView and a 
 ### UI State: Basic Elements
 The initial screen contains the main title and the action button.
 
-!(assets/main_screen_1.PNG)
+![](assets/main_screen_1.PNG)
 
 ### Interaction: Button Click
 When the button is clicked, a simple Toast notification is triggered.
 
-!(assets/main_screen_2.PNG)
+![](assets/main_screen_2.PNG)
 
 ---
 
@@ -36,7 +36,7 @@ The `improved-ui` branch contains all three required enhancements: ImageView, us
 ### UI State: Input and Enhanced Layout
 The main screen is updated to include an ImageView (Android logo) and an EditText field for user input.
 
-!(assets/improved_screen_3.PNG)
+![](assets/improved_screen_3.PNG)
 
 ### Interaction: Input Validation (Improvement 1)
 If the user attempts to click the navigation button without entering a value, input validation prevents navigation and displays a Toast error message.
