@@ -16,7 +16,7 @@ class MainActivity : AppCompatActivity() {
         val clickMeButton: Button = findViewById(R.id.clickMeButton)
         val nameEditText: EditText = findViewById(R.id.nameEditText)
 
-        // Set the click listener to handle input and navigation
+
         clickMeButton.setOnClickListener {
 
             val userName = nameEditText.text.toString()
@@ -24,12 +24,15 @@ class MainActivity : AppCompatActivity() {
             // Personalized Toast message
             if (userName.isBlank()) {
                 Toast.makeText(this, "Please enter your name!", Toast.LENGTH_SHORT).show()
-                return@setOnClickListener // Stop execution if input is missing
+                return@setOnClickListener
             } else {
                 Toast.makeText(this, "Hello, $userName! Navigating...", Toast.LENGTH_SHORT).show()
             }
 
-            // Improvement 3: Navigate using an Intent
+
+
+
+            //  Navigate using an Intent
             val intent = Intent(this, ImprovedActivity::class.java)
 
             // Pass the user name to the next activity

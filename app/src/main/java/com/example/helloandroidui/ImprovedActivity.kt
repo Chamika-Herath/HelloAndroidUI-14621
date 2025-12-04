@@ -20,7 +20,7 @@ package com.example.helloandroidui
             if (userName.isNullOrEmpty()) {
                 welcomeTextView.text = "Welcome to the Improved UI!"
             } else {
-                welcomeTextView.text = "Hello, $userName! Great improvements!"
+                welcomeTextView.text = "Hello, $userName! Nice Day!"
             }
         }
     }
