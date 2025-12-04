@@ -20,7 +20,7 @@ The `main` branch contains the initial core requirement: a basic TextView and a 
 ### UI State: Basic Elements
 The initial screen contains the main title and the action button.
 
-!(assets/main_screen_1.png)
+!(assets/main_screen_1.png.PNG)
 
 ### Interaction: Button Click
 When the button is clicked, a simple Toast notification is triggered.
