@@ -1,4 +1,4 @@
-# 📱 SEN4302 - Lab Activity 01: Hello Android UI
+# 📱 SEN4302 - Lab Activity 01: Hello Android UI (14621)
 
 ## 👨‍💻 Student Information
 | Detail | Value |
@@ -9,13 +9,13 @@
 
 ## ✨ Project Summary
 
-This project implements the requirements for Lab Activity 01 of Mobile Application Development (SEN4302), demonstrating basic UI creation, event handling, user input validation, and multi-activity navigation using two distinct Git branches.
+This project contains the solution for Lab Activity 01, demonstrating basic UI creation, event handling, and enhanced features like user input validation and multi-activity navigation using two distinct Git branches.
 
 ---
 
 ## 🌳 Branch 1: `main` (Basic UI Implementation)
 
-The `main` branch contains the initial core requirements: a basic TextView and a Button that displays a Toast message upon interaction.
+The `main` branch contains the initial core requirement: a basic TextView and a working Button that displays a simple Toast message.
 
 ### UI State: Basic Elements
 The initial screen contains the main title and the action button.
@@ -31,7 +31,7 @@ When the button is clicked, a simple Toast notification is triggered.
 
 ## 🚀 Branch 2: `improved-ui` (Enhanced Features)
 
-The `improved-ui` branch contains all required enhancements, including an ImageView, an EditText field for user input, input validation, and navigation to a second activity.
+The `improved-ui` branch contains all three required enhancements: ImageView, user input validation, and navigation to a second activity.
 
 ### UI State: Input and Enhanced Layout
 The main screen is updated to include an ImageView (Android logo) and an EditText field for user input.
@@ -39,7 +39,7 @@ The main screen is updated to include an ImageView (Android logo) and an EditTex
 !(assets/improved_screen_3.png)
 
 ### Interaction: Input Validation (Improvement 1)
-If the user attempts to click the navigation button without entering a value, input validation is triggered, and a Toast error message is displayed.
+If the user attempts to click the navigation button without entering a value, input validation prevents navigation and displays a Toast error message.
 
 * **No Input Entered:**
     ![Image showing the validation Toast message when the input field is empty](assets/improved_screen_4.png)
@@ -48,7 +48,7 @@ If the user attempts to click the navigation button without entering a value, in
     ![Image showing the validation Toast message when the input field is empty (close-up)](assets/improved_screen_5.png)
 
 ### Interaction: Personalized Greeting and Navigation (Improvement 2 & 3)
-If input is successfully entered, a personalized greeting is shown via Toast, and the app navigates to the `ImprovedActivity` using an Intent. The input value is passed to the new screen.
+If input is entered, a personalized Toast message is shown, and the app navigates to the `ImprovedActivity` using an Intent, passing the user's name to the new screen.
 
 ![Image showing the personalized greeting on the second activity after successful navigation](assets/improved_screen_6.png)
 
@@ -65,8 +65,7 @@ If input is successfully entered, a personalized greeting is shown via Toast, an
     ```bash
     git checkout improved-ui
     ```
-4.  Run the project on an emulator or physical device.
-
----
-
-*Remember to replace `YOUR_GITHUB_USERNAME` and the filenames/paths if they differ.*
+4.  **Resolve Kotlin Error:** (Necessary step due to environment mismatch)
+    * Open `build.gradle` (Project level).
+    * Find `id 'org.jetbrains.kotlin.android' version 'X.Y.Z' apply false` and manually change the version to **`1.7.20`** (or a similar stable version).
+5.  Run the project on an emulator or physical device.
