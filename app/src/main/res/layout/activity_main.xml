@@ -5,9 +5,16 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:gravity="center"
+    android:gravity="center_horizontal"
     android:padding="32dp"
     tools:context=".MainActivity">
+
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/ic_launcher_foreground"
+        android:contentDescription="Android Logo"
+        android:layout_marginBottom="20dp"/>
 
     <TextView
         android:id="@+id/welcomeTextView"
@@ -16,15 +23,23 @@
         android:text="Welcome to Android Development!"
         android:textSize="24sp"
         android:textStyle="bold"
-        android:layout_marginBottom="40dp"
-        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="20dp"
         android:textAlignment="center"
         />
+
+    <EditText
+        android:id="@+id/nameEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter your name"
+        android:inputType="textPersonName"
+        android:minHeight="48dp"
+        android:layout_marginBottom="30dp"/>
 
     <Button
         android:id="@+id/clickMeButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Click Me" />
+        android:text="GO TO IMPROVED UI" />
 
 </LinearLayout>
